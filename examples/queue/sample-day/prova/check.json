@@ -1,0 +1,16 @@
+{
+  "note": "Sanitized snapshot of a real pre-post link check. Job IDs and referral codes are placeholders. A live run of scripts/check_links.py should be pointed at the real job-specific URL.",
+  "checked_at_timezone": "America/Sao_Paulo",
+  "urls": [
+    {
+      "key": "data-scientist",
+      "url": "https://jobs.micro1.ai/post/<JOB_ID>?referralCode=<REFERRAL_CODE>&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "status": 200,
+      "final_url": "https://jobs.micro1.ai/post/<JOB_ID>?referralCode=<REFERRAL_CODE>&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "title": "Data Scientist | Apply on Job",
+      "h1": "Data Scientist",
+      "ref_in_url": true,
+      "required_params_kept": ["referralCode", "utm_source", "utm_medium", "utm_campaign"]
+    }
+  ]
+}
